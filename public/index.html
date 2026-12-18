@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDL3 OpenGL ES 3.0 WebAssembly (C++)</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #1a1a1a;
+        }
+
+        #canvas {
+            display: block;
+        }
+
+        .repo-link {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            margin: 0;
+            font-family: sans-serif;
+            z-index: 10;
+        }
+
+        .repo-link a {
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="canvas" oncontextmenu="event.preventDefault()"></canvas>
+    <p class="repo-link">
+        <a href="https://github.com/ivan-enzhaev/vscodium-sdl3-gles3-wasm-cpp" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+    </p>
+    <script async src="js/app.js"></script>
+</body>
+
+</html>
